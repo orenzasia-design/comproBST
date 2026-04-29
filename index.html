@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>PT. Berkah Sukses Teknik | Authorized DAFENG Dealer</title>
+  <meta name="description" content="PT. Berkah Sukses Teknik – Distributor resmi alat mesin pertanian DAFENG. Traktor modern, combine harvester, dan implement berkualitas tinggi dengan dukungan purna jual profesional.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #FBFCF8;
+      color: #1C2E1A;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+    :root {
+      --primary: #0F6B3A;
+      --primary-dark: #0A4F2A;
+      --primary-light: #E0F2E6;
+      --gold: #C9A03D;
+      --gold-light: #F8F2E3;
+      --gray-50: #FAFAFA;
+      --gray-100: #F0F0F0;
+      --gray-700: #3A4D38;
+      --shadow-sm: 0 12px 30px rgba(0, 0, 0, 0.05);
+      --shadow-md: 0 20px 35px -8px rgba(15, 107, 58, 0.12);
+      --border-light: #E2E8E0;
+    }
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 0.9rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(15, 107, 58, 0.15);
+      transition: all 0.2s;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .logo img {
+      height: 48px;
+      width: auto;
+    }
+    .logo-text {
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.3px;
+      background: linear-gradient(135deg, #0F6B3A 20%, #C9A03D 90%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .lang-toggle {
+      background: transparent;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      padding: 0.4rem 1rem;
+      border-radius: 40px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.8rem;
+      margin-right: 1.2rem;
+      transition: 0.2s;
+    }
+    .lang-toggle:hover {
+      background: var(--primary);
+      color: white;
+    }
+    nav ul {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    nav a {
+      text-decoration: none;
+      font-weight: 500;
+      color: #2D3A2B;
+      transition: 0.2s;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: var(--primary); }
+    .menu-toggle {
+      display: none;
+      font-size: 1.8rem;
+      background: none;
+      border: none;
+      color: var(--primary);
+      cursor: pointer;
+    }
+    @media (max-width: 768px) {
+      .menu-toggle { display: block; }
+      nav ul {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background: white;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        transition: 0.3s;
+        box-shadow: -5px 0 20px rgba(0,0,0,0.05);
+        z-index: 999;
+        border-left: 3px solid var(--primary);
+      }
+      nav ul.active { right: 0; }
+    }
+    section {
+      padding: 110px 5% 80px;
+    }
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 2.5rem;
+      letter-spacing: -0.02em;
+    }
+    .section-title span {
+      color: var(--primary);
+      border-bottom: 3px solid var(--gold);
+      padding-bottom: 6px;
+    }
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(120deg, #F4FAF0 0%, #FFFFFF 100%);
+      position: relative;
+    }
+    .hero-content {
+      max-width: 750px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+    .hero-highlight {
+      color: var(--primary);
+    }
+    .hero-sub {
+      font-size: 1.1rem;
+      color: #4A5B46;
+      max-width: 600px;
+      margin: 1.2rem auto;
+    }
+    .btn-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 0.8rem 2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.25s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 6px 14px rgba(15, 107, 58, 0.25);
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      border: 1.5px solid var(--primary);
+      background: transparent;
+      color: var(--primary);
+    }
+    .btn-outline:hover {
+      background: var(--primary-light);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    .product-card {
+      background: white;
+      border-radius: 32px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-light);
+      cursor: pointer;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--primary);
+    }
+    .product-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      background: #EFF6EC;
+    }
+    .product-body {
+      padding: 1.6rem;
+      text-align: center;
+    }
+    .product-body h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+    .badge {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      display: inline-block;
+      margin: 0.6rem 0;
+    }
+    .optional-note {
+      font-size: 0.7rem;
+      color: var(--gold);
+      background: var(--gold-light);
+      display: inline-block;
+      padding: 0.2rem 0.7rem;
+      border-radius: 20px;
+    }
+    .certificate-card {
+      max-width: 900px;
+      margin: 1.5rem auto;
+      background: white;
+      border-radius: 32px;
+      box-shadow: var(--shadow-sm);
+      padding: 1.5rem;
+      text-align: center;
+      border: 1px solid var(--border-light);
+    }
+    .cert-image {
+      max-width: 100%;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    .features-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+    .feature-card {
+      flex: 1 1 240px;
+      background: white;
+      border-radius: 28px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      border: 1px solid var(--border-light);
+      transition: 0.2s;
+    }
+    .feature-card i {
+      font-size: 2.5rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+    .contact-card {
+      flex: 1 1 200px;
+      background: var(--gray-50);
+      border-radius: 28px;
+      padding: 2rem;
+      text-align: center;
+      transition: 0.2s;
+      border: 1px solid var(--border-light);
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .contact-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-3px);
+    }
+    .contact-card i {
+      font-size: 2.5rem;
+    }
+    .contact-card h3 {
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+    footer {
+      background: #1C2E1A;
+      color: #C8D9C4;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+    }
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(6px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      visibility: hidden;
+      opacity: 0;
+      transition: 0.2s;
+    }
+    .modal-overlay.active {
+      visibility: visible;
+      opacity: 1;
+    }
+    .modal {
+      background: white;
+      max-width: 950px;
+      width: 92%;
+      max-height: 85vh;
+      overflow-y: auto;
+      border-radius: 36px;
+      padding: 2rem;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1.5rem;
+      font-size: 1.8rem;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+    .comparison-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.8rem;
+    }
+    .comparison-table th, .comparison-table td {
+      border: 1px solid #E2E8E0;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    .comparison-table th {
+      background: #F4F9F2;
+    }
+    @media (max-width: 640px) {
+      .hero-content h1 { font-size: 2.2rem; }
+      .section-title { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">
+    <img src="logobst.jpg" alt="BST Logo" onerror="this.src='https://placehold.co/50x50?text=BST'">
+    <div class="logo-text">BERKAH SUKSES TEKNIK</div>
+  </div>
+  <div style="display: flex; align-items: center;">
+    <button class="lang-toggle" id="langToggle">🌐 <span id="langText">ID</span></button>
+    <nav>
+      <button class="menu-toggle" id="menuToggleBtn">☰</button>
+      <ul id="navMenu">
+        <li><a href="#home" data-lang="nav.home">Beranda</a></li>
+        <li><a href="#products" data-lang="nav.products">Produk</a></li>
+        <li><a href="#certificate" data-lang="nav.certificate">Sertifikat</a></li>
+        <li><a href="#whyus" data-lang="nav.whyus">Keunggulan</a></li>
+        <li><a href="#contact" data-lang="nav.contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>PT. BERKAH SUKSES <span class="hero-highlight">TEKNIK</span><br><span style="font-size: 1.6rem;">Authorized Dealer of DAFENG</span></h1>
+    <p class="hero-sub" data-lang="hero.desc">Distributor resmi GOLD DAFENG – solusi mekanisasi pertanian modern. Traktor, combine, implement dengan layanan purna jual profesional.</p>
+    <div class="btn-group">
+      <a href="#products" class="btn btn-primary" data-lang="hero.explore">🌾 Lihat Produk</a>
+      <a href="#contact" class="btn btn-outline" data-lang="hero.contact">📞 Hubungi Kami</a>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <h2 class="section-title"><span data-lang="products.title">Alat Mesin Pertanian</span> DAFENG</h2>
+  <div class="product-grid" id="productGrid"></div>
+  <h2 class="section-title" style="margin-top: 3rem;"><span data-lang="implements.title">Implement & Alat Bantu</span></h2>
+  <div class="product-grid" id="implementGrid"></div>
+</section>
+
+<section id="certificate">
+  <h2 class="section-title"><span data-lang="cert.title">Official Dealer</span> Certificate</h2>
+  <div class="certificate-card">
+    <img src="DAFENG Certificate.jpg" class="cert-image" alt="DAFENG Distributor Certificate" onerror="this.src='https://placehold.co/800x500?text=DAFENG+Certificate'">
+    <p style="margin-top: 1rem; font-weight: 500; color: var(--primary);" data-lang="cert.caption">Resmi ditunjuk sebagai Authorized Dealer oleh Shandong Gold Dafeng Machinery Co., Ltd.</p>
+  </div>
+</section>
+
+<section id="whyus">
+  <h2 class="section-title"><span data-lang="why.title">Mengapa</span> <span data-lang="why.bst">Berkah Sukses Teknik?</span></h2>
+  <div class="features-grid">
+    <div class="feature-card"><i class="fas fa-trophy"></i><h3 data-lang="feature1.title">Official Dealer</h3><p data-lang="feature1.desc">Garansi resmi pabrik & dukungan teknis langsung.</p></div>
+    <div class="feature-card"><i class="fas fa-clock"></i><h3 data-lang="feature2.title">Respons Cepat</h3><p data-lang="feature2.desc">Tim sales dan teknisi siap membantu dalam hitungan jam.</p></div>
+    <div class="feature-card"><i class="fas fa-chart-line"></i><h3 data-lang="feature3.title">Analisis TCO</h3><p data-lang="feature3.desc">Estimasi biaya kepemilikan 5 tahun, perbandingan fair.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title"><span data-lang="contact.title">Hubungi</span> <span data-lang="contact.team">Tim Kami</span></h2>
+  <div class="contact-grid">
+    <a href="https://wa.me/6288802032033?text=Halo%20BST%2C%20saya%20tertarik%20dengan%20produk%20DAFENG." target="_blank" class="contact-card">
+      <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+      <h3>WhatsApp</h3>
+    </a>
+    <a href="mailto:bst.dafeng@gmail.com" class="contact-card">
+      <i class="fas fa-envelope" style="color: var(--primary);"></i>
+      <h3>Email</h3>
+    </a>
+    <div class="contact-card">
+      <i class="fas fa-map-marker-alt" style="color: var(--primary);"></i>
+      <h3>Kantor</h3>
+      <p style="font-size: 0.8rem; margin-top: 0.3rem;">Wisma Korindo, Jl. MT. Haryono Kav. 62, Pancoran, Jakarta Selatan 12780</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p data-lang="footer">© 2025 PT. Berkah Sukses Teknik — Authorized Dealer DAFENG | Solusi Mekanisasi Pertanian Modern</p>
+</footer>
+
+<!-- Modal Detail Produk -->
+<div class="modal-overlay" id="modalProduct">
+  <div class="modal"><button class="modal-close" onclick="closeModal('modalProduct')">&times;</button><div id="modalProductContent"></div></div>
+</div>
+
+<!-- Modal TCO Perbandingan -->
+<div class="modal-overlay" id="modalTCO">
+  <div class="modal"><button class="modal-close" onclick="closeModal('modalTCO')">&times;</button><div id="modalTCOContent"></div></div>
+</div>
+
+<!-- Modal Video Demo (Combine) -->
+<div class="modal-overlay" id="modalVideo">
+  <div class="modal" style="max-width: 800px;"><button class="modal-close" onclick="closeModal('modalVideo')">&times;</button><div id="modalVideoContent"></div></div>
+</div>
+
+<script>
+  // ---------- MULTI LANGUAGE ----------
+  const translations = {
+    id: {
+      langText: 'ID',
+      nav: { home: 'Beranda', products: 'Produk', certificate: 'Sertifikat', whyus: 'Keunggulan', contact: 'Kontak' },
+      hero: { desc: 'Distributor resmi GOLD DAFENG – solusi mekanisasi pertanian modern. Traktor, combine, implement dengan layanan purna jual profesional.', explore: '🌾 Lihat Produk', contact: '📞 Hubungi Kami' },
+      products: { title: 'Alat Mesin Pertanian' },
+      implements: { title: 'Implement & Alat Bantu' },
+      cert: { title: 'Official Dealer', caption: 'Resmi ditunjuk sebagai Authorized Dealer oleh Shandong Gold Dafeng Machinery Co., Ltd.' },
+      why: { title: 'Mengapa', bst: 'Berkah Sukses Teknik?' },
+      feature1: { title: 'Official Dealer', desc: 'Garansi resmi pabrik & dukungan teknis langsung.' },
+      feature2: { title: 'Respons Cepat', desc: 'Tim sales dan teknisi siap membantu dalam hitungan jam.' },
+      feature3: { title: 'Analisis TCO', desc: 'Estimasi biaya kepemilikan 5 tahun, perbandingan fair.' },
+      contact: { title: 'Hubungi', team: 'Tim Kami' },
+      footer: '© 2025 PT. Berkah Sukses Teknik — Authorized Dealer DAFENG | Solusi Mekanisasi Pertanian Modern',
+      detail: 'Detail & Spesifikasi', price: 'Tanya Harga', tcoBtn: 'Estimasi Biaya Operasional',
+      cabinNote: 'Kabin tersedia sebagai opsi (AC / non-AC)',
+      videoDemo: '🎬 Video Demo'
+    },
+    en: {
+      langText: 'EN',
+      nav: { home: 'Home', products: 'Products', certificate: 'Certificate', whyus: 'Why Us', contact: 'Contact' },
+      hero: { desc: 'Official GOLD DAFENG distributor – modern agricultural mechanization. Tractors, combines, implements with professional after-sales.', explore: '🌾 View Products', contact: '📞 Contact Us' },
+      products: { title: 'Agricultural Machinery' },
+      implements: { title: 'Implements & Attachments' },
+      cert: { title: 'Official Dealer', caption: 'Officially appointed Authorized Dealer by Shandong Gold Dafeng Machinery Co., Ltd.' },
+      why: { title: 'Why', bst: 'Berkah Sukses Teknik?' },
+      feature1: { title: 'Official Dealer', desc: 'Factory warranty & direct technical support.' },
+      feature2: { title: 'Fast Response', desc: 'Sales & technical team ready within hours.' },
+      feature3: { title: 'TCO Analysis', desc: '5-year ownership cost estimate, fair comparison.' },
+      contact: { title: 'Contact', team: 'Our Team' },
+      footer: '© 2025 PT. Berkah Sukses Teknik — Authorized DAFENG Dealer | Modern Agricultural Mechanization',
+      detail: 'Details & Specs', price: 'Ask Price', tcoBtn: 'Operational Cost Estimate',
+      cabinNote: 'Cabin available as optional (AC / non-AC)',
+      videoDemo: '🎬 Video Demo'
+    }
+  };
+  let currentLang = 'id';
+  function t(key) {
+    const keys = key.split('.');
+    let val = translations[currentLang];
+    for (let k of keys) if (val && val[k] !== undefined) val = val[k]; else return key;
+    return val;
+  }
+  function applyLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem('bstLang', lang);
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      const key = el.getAttribute('data-lang');
+      const translated = t(key);
+      if (translated) el.textContent = translated;
+    });
+    document.getElementById('langText').textContent = translations[lang].langText;
+    renderProducts();
+  }
+  function toggleLang() { applyLanguage(currentLang === 'id' ? 'en' : 'id'); }
+  document.getElementById('langToggle').addEventListener('click', toggleLang);
+
+  // --- Product Data (DAFENG) ---
+  const tractorData = {
+    DF504: { name: 'DF504', hp: 50, img: 'df504.jpg', priceBase: 5324, specs_id: ['4 silinder 50 HP', 'Transmisi 8F+4R', '4WD + Power Steering', 'PTO 540/720 rpm', 'Angkat 3-point: 800 kg'], specs_en: ['4-cyl 50 HP', '8F+4R transmission', '4WD + Power Steering', 'PTO 540/720 rpm', 'Lift: 800 kg'], desc_id: 'Traktor serbaguna, irit BBM, kabin opsional.', desc_en: 'Versatile, fuel efficient tractor, cabin optional.' },
+    DF704: { name: 'DF704', hp: 70, img: 'df704.jpg', priceBase: 6676, specs_id: ['70 HP', '8F+4R', 'PTO 540/1000 rpm', 'Angkat 1.200 kg'], specs_en: ['70 HP', '8F+4R', 'PTO 540/1000 rpm', 'Lift 1,200 kg'], desc_id: 'Traktor tangguh untuk lahan berat, kabin opsional.', desc_en: 'Powerful for heavy soil, cabin optional.' },
+    DF904: { name: 'DF904', hp: 90, img: 'df904.jpg', priceBase: 10310, specs_id: ['90 HP', '12F+4R', 'PTO 540/1000 rpm', 'Angkat 1.600 kg'], specs_en: ['90 HP', '12F+4R', 'PTO 540/1000 rpm', 'Lift 1,600 kg'], desc_id: 'Traktor heavy-duty, kabin AC opsional.', desc_en: 'Heavy-duty tractor, optional AC cabin.' },
+    DF1004: { name: 'DF1004', hp: 100, img: 'df1004.jpg', priceBase: 10408, specs_id: ['100 HP', '12F+12R Powershuttle', 'PTO 540/1000 rpm', 'Angkat 2.000 kg'], specs_en: ['100 HP', '12F+12R Powershuttle', 'PTO 540/1000 rpm', 'Lift 2,000 kg'], desc_id: 'Traktor flagship, kenyamanan premium, kabin opsional.', desc_en: 'Flagship tractor, premium comfort, cabin optional.' },
+    Combine4LZ7: { name: '4LZ-7', hp: 120, img: '4lz7.jpg', priceBase: 18900, specs_id: ['120 HP', 'Kapasitas 5-7 ton/jam', 'Grain tank 1.500 L', 'Lebar potong 2.2 m', 'Sistem aksial'], specs_en: ['120 HP', 'Capacity 5-7 t/h', 'Grain tank 1,500 L', 'Cutting width 2.2 m', 'Axial system'], desc_id: 'Combine harvester modern, efisiensi tinggi, kabin standar.', desc_en: 'Modern combine harvester, high efficiency, standard cabin.' }
+  };
+  const implementsList = [
+    { name: 'Rotary Tiller', img: 'rotarytiller.jpg', icon: 'fas fa-tractor', desc_id: 'Pengolah tanah sempurna', desc_en: 'Perfect soil cultivation' },
+    { name: 'Disc Plough', img: 'discplough.jpg', icon: 'fas fa-arrow-down', desc_id: 'Bajak piringan untuk lahan keras', desc_en: 'Disc plow for hard soil' },
+    { name: 'Agricultural Trailer', img: 'trailer.jpg', icon: 'fas fa-truck', desc_id: 'Angkut hasil panen hingga 5 ton', desc_en: 'Harvest transport up to 5 tons' }
+  ];
+
+  function getFinalPrice(baseUSD) {
+    const kurs = 17000, shipping = 1100, duty = 0.05, pdi = 0.01, tools = 7500000;
+    return (baseUSD * kurs + shipping * kurs) * (1 + duty + pdi) + tools;
+  }
+
+  const competitorBench = {
+    'DAFENG': { fuel: 112000000, maintPct: 0.03, overhaulPct: 0.2, resalePct: 0.35, priceFactor: 1 },
+    'KUBOTA (K)': { fuel: 100800000, maintPct: 0.045, overhaulPct: 0.18, resalePct: 0.42, priceFactor: 1.67 },
+    'JOHN DEERE (JD)': { fuel: 105000000, maintPct: 0.05, overhaulPct: 0.19, resalePct: 0.45, priceFactor: 1.84 },
+    'MF (Massey Ferguson)': { fuel: 108000000, maintPct: 0.048, overhaulPct: 0.2, resalePct: 0.38, priceFactor: 2.09 },
+    'YANMAR (Y)': { fuel: 106000000, maintPct: 0.047, overhaulPct: 0.19, resalePct: 0.41, priceFactor: 1.75 }
+  };
+  function getCompetitorTCO(basePriceUSD, hp) {
+    const baseFinal = getFinalPrice(basePriceUSD);
+    const results = [];
+    for (const [brand, data] of Object.entries(competitorBench)) {
+      const finalPrice = (brand === 'DAFENG') ? baseFinal : getFinalPrice(basePriceUSD * data.priceFactor);
+      const fuelPerYear = data.fuel * (hp / 100);
+      const maintPerYear = finalPrice * data.maintPct;
+      const overhaul = finalPrice * data.overhaulPct;
+      const resale = finalPrice * data.resalePct;
+      const total5 = finalPrice + (fuelPerYear + maintPerYear) * 5 + overhaul - resale;
+      results.push({ brand, finalPrice, fuelPerYear, maintPerYear, overhaul, resale, total5, perYear: total5 / 5 });
+    }
+    return results;
+  }
+
+  function formatIDR(val) { return new Intl.NumberFormat('id-ID').format(Math.round(val)); }
+
+  function askPrice(product) {
+    const msg = currentLang === 'id' ? `Halo PT. BST, saya tertarik dengan ${product}. Mohon info harga & ketersediaan.` : `Hello BST, I'm interested in ${product}. Please share price & availability.`;
+    window.open(`https://wa.me/6288802032033?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+  function askImplement(name) {
+    const msg = currentLang === 'id' ? `Harga implement ${name} DAFENG?` : `Price for ${name} implement DAFENG?`;
+    window.open(`https://wa.me/6288802032033?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+
+  function openProductDetail(modelKey) {
+    const p = tractorData[modelKey];
+    const isId = currentLang === 'id';
+    const specs = isId ? p.specs_id : p.specs_en;
+    const desc = isId ? p.desc_id : p.desc_en;
+    const cabinNote = currentLang === 'id' ? t('cabinNote') : 'Cabin optional (AC/non-AC)';
+    document.getElementById('modalProductContent').innerHTML = `
+      <h2 style="color: #0F6B3A;">${p.name} (${p.hp} HP)</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 1rem;">
+        <div style="flex:1; text-align:center"><img src="${p.img}" style="max-width:100%; border-radius: 24px;" onerror="this.src='https://placehold.co/400x300'"></div>
+        <div style="flex:2"><ul style="padding-left: 1.2rem;">${specs.map(s => `<li>${s}</li>`).join('')}</ul>
+        <p style="margin: 1rem 0;">${desc}</p>
+        ${p.name !== '4LZ-7' ? `<div class="optional-note" style="margin-bottom:1rem;">${cabinNote}</div>` : ''}
+        <div style="display: flex; gap: 1rem;"><button class="btn btn-primary" onclick="askPrice('${p.name}')">📞 ${t('price')}</button><button class="btn btn-outline" onclick="showTCO('${modelKey}')">📊 ${t('tcoBtn')}</button></div></div>
+      </div>
+    `;
+    openModal('modalProduct');
+  }
+
+  function showTCO(modelKey) {
+    const p = tractorData[modelKey];
+    const competitors = getCompetitorTCO(p.priceBase, p.hp);
+    let rows = '';
+    competitors.forEach(c => {
+      rows += `<tr><td><strong>${c.brand}</strong></td><td>Rp ${formatIDR(c.finalPrice)}</td><td>Rp ${formatIDR(c.fuelPerYear)}</td><td>Rp ${formatIDR(c.maintPerYear)}</td><td>Rp ${formatIDR(c.overhaul)}</td><td>Rp ${formatIDR(c.resale)}</td><td>Rp ${formatIDR(c.total5)}</td><td>Rp ${formatIDR(c.perYear)}</td></tr>`;
+    });
+    document.getElementById('modalTCOContent').innerHTML = `
+      <h2 style="color:#0F6B3A;">📊 Estimasi Biaya Kepemilikan – ${p.name} (${p.hp} HP)</h2>
+      <p style="background:#EFF6EC; padding:0.8rem; border-radius: 20px; margin:1rem 0;">*Asumsi: solar Rp14.000/L, 1.000 jam/tahun, 0.08 L/HP/jam. Harga perolehan sudah termasuk bea masuk & pengiriman.</p>
+      <div style="overflow-x:auto;"><table class="comparison-table"><thead><tr><th>Brand</th><th>Harga Perolehan</th><th>BBM/tahun</th><th>Maintenance/tahun</th><th>Overhaul(th5)</th><th>Nilai Residu</th><th>Total 5 Tahun</th><th>Rata-rata/th</th></tr></thead><tbody>${rows}</tbody></table></div>
+      <p style="font-size:0.7rem; margin-top:1rem;">*Data kompetitor merupakan perkiraan berdasarkan spesifikasi umum pasar dan wawancara lapangan.</p>
+      <button class="btn btn-primary" style="margin-top:1rem;" onclick="askPrice('${p.name}')">📞 ${t('price')}</button>
+    `;
+    openModal('modalTCO');
+  }
+
+  function openVideoDemo() {
+    document.getElementById('modalVideoContent').innerHTML = `
+      <h2 style="color:#0F6B3A;">🎬 Video Demo Rice Harvester 4LZ-7</h2>
+      <div style="display:grid; gap:1rem; margin-top:1rem;">
+        <video controls width="100%" style="border-radius:16px;"><source src="rh4lz-7-1.mp4" type="video/mp4"> Browser tidak support video.</video>
+        <video controls width="100%" style="border-radius:16px;"><source src="rh4lz-7-2.mp4" type="video/mp4"></video>
+        <video controls width="100%" style="border-radius:16px;"><source src="rh4lz-7-3.mp4" type="video/mp4"></video>
+      </div>
+      <p style="margin-top:1rem;">*Pastikan file video tersedia di folder yang sama.</p>
+    `;
+    openModal('modalVideo');
+  }
+
+  function renderProducts() {
+    const grid = document.getElementById('productGrid');
+    grid.innerHTML = '';
+    for (const [key, p] of Object.entries(tractorData)) {
+      const isCombine = key === 'Combine4LZ7';
+      grid.innerHTML += `
+        <div class="product-card" onclick="openProductDetail('${key}')">
+          <img src="${p.img}" class="product-img" onerror="this.src='https://placehold.co/400x220'">
+          <div class="product-body">
+            <h3>${p.name}</h3><div class="badge">${p.hp} HP</div>
+            <p style="font-size:0.85rem;">${currentLang === 'id' ? p.desc_id.substring(0, 60) : p.desc_en.substring(0, 60)}...</p>
+            ${!isCombine ? `<div class="optional-note" style="margin:0.5rem 0;">${t('cabinNote')}</div>` : ''}
+            <div style="display:flex; gap:0.5rem; justify-content:center; margin-top:0.5rem;">
+              <button class="btn btn-outline btn-sm" style="padding:0.4rem 1rem;">${t('detail')}</button>
+              ${isCombine ? `<button class="btn btn-outline btn-sm" style="border-color:#C9A03D;" onclick="event.stopPropagation();openVideoDemo()">${t('videoDemo')}</button>` : ''}
+            </div>
+          </div>
+        </div>`;
+    }
+    const implGrid = document.getElementById('implementGrid');
+    implGrid.innerHTML = '';
+    implementsList.forEach(impl => {
+      implGrid.innerHTML += `
+        <div class="product-card" onclick="askImplement('${impl.name}')">
+          <img src="${impl.img}" class="product-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div style="display:none; height:220px; align-items:center; justify-content:center; background:#EFF6EC;"><i class="${impl.icon}" style="font-size:3rem; color:var(--primary);"></i></div>
+          <div class="product-body"><h3>${impl.name}</h3><p>${currentLang === 'id' ? impl.desc_id : impl.desc_en}</p><button class="btn btn-outline btn-sm">${t('price')}</button></div>
+        </div>`;
+    });
+  }
+
+  function openModal(id) { document.getElementById(id).classList.add('active'); }
+  function closeModal(id) { document.getElementById(id).classList.remove('active'); }
+  window.openModal = openModal; window.closeModal = closeModal;
+  window.openProductDetail = openProductDetail; window.showTCO = showTCO;
+  window.askPrice = askPrice; window.askImplement = askImplement;
+  window.openVideoDemo = openVideoDemo;
+
+  document.addEventListener('DOMContentLoaded', () => {
+    applyLanguage('id');
+    document.getElementById('menuToggleBtn').addEventListener('click', () => document.getElementById('navMenu').classList.toggle('active'));
+    document.querySelectorAll('#navMenu a').forEach(a => a.addEventListener('click', () => document.getElementById('navMenu').classList.remove('active')));
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => anchor.addEventListener('click', function(e) {
+      e.preventDefault(); document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+    }));
+    document.querySelectorAll('.modal-overlay').forEach(ov => ov.addEventListener('click', function(e) { if (e.target === this) closeModal(this.id); }));
+    window.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.active').forEach(ov => closeModal(ov.id)); });
+    window.addEventListener('contextmenu', e => e.preventDefault());
+  });
+</script>
+</body>
+</html>
